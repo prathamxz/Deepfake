@@ -1,13 +1,15 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.venv/
 venv/
 env/
 data/
 .kaggle/
 kaggle.json
 .DS_Store
-models/
+models/*
+!models/deepfake_detector.keras
 extension/lib/tf.min.js
 extension/model/*.bin
 extension/model/model.json
