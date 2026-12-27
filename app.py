@@ -1351,38 +1351,6 @@ def main():
     </div>
     """, unsafe_allow_html=True)
 
-    # Check for Keras 3 environment mismatch
-    is_keras_3 = False
-    try:
-        import keras
-        if keras.__version__.startswith("3"):
-            is_keras_3 = True
-    except Exception:
-        import tensorflow as tf
-        if hasattr(tf, "keras") and hasattr(tf.keras, "__version__") and tf.keras.__version__.startswith("3"):
-            is_keras_3 = True
-
-    if is_keras_3:
-        st.error("""
-        ### ⚠️ Compatibility Warning: Keras 3 Environment Detected
-
-        DeepGuard AI model weights were trained using **Keras 2 (TensorFlow 2.13 - 2.15)**.
-        Running under Keras 3 (TensorFlow 2.16+) causes layers to align incorrectly,
-        resulting in incorrect predictions (e.g. AI-generated images incorrectly classified as REAL).
-
-        **To fix this, please run the application in the `deepguard` conda environment:**
-
-        1. **Stop** this current streamlit server (press `Ctrl+C` in your terminal).
-        2. **Activate** the deepguard conda environment:
-           ```bash
-           conda activate deepguard
-           ```
-        3. **Relaunch** the application:
-           ```bash
-           streamlit run app.py
-           ```
-        """)
-
     # ── Load Model ───────────────────────────────────────────────────────────
     model = load_model()
     detector = load_face_detector()
