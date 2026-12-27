@@ -1,5 +1,9 @@
 # 🛡️ DeepGuard AI — Deepfake Detection System
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://deepfakedetectorpratham.streamlit.app/)
+
+🚀 **Live Web App:** https://deepfakedetectorpratham.streamlit.app/
+
 A real-time deepfake detection system built with **EfficientNetV2B0 + CBAM Attention**, deployed as both a **Chrome Extension** and a **Streamlit web app** for AI-generated content detection — directly in the browser, with zero data leaving your device.
 
 **Final Model Performance:**
@@ -72,6 +76,8 @@ extension/
 ---
 
 ## 💻 Streamlit Web App
+
+**Live Demo:** https://deepfakedetectorpratham.streamlit.app/
 
 For deeper, manual analysis beyond the extension's automatic scanning. Powered by the same detection engine.
 
