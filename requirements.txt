@@ -1,11 +1,11 @@
-tensorflow-cpu>=2.16.0,<2.20.0; sys_platform == "linux"
-tensorflow>=2.16.0,<2.20.0; sys_platform != "linux"
+tensorflow-cpu>=2.16.0; sys_platform == "linux"
+tensorflow>=2.16.0; sys_platform != "linux"
 streamlit>=1.30.0
 streamlit-lottie>=0.0.5
 opencv-python-headless>=4.8.0
 mtcnn>=1.0.0
 Pillow>=10.0.0
-numpy>=1.24.0,<2.2.0
+numpy>=1.24.0
 pandas>=2.0.0
 requests>=2.31.0
 matplotlib>=3.7.0
